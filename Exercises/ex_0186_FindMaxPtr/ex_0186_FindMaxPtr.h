@@ -10,3 +10,4 @@
 // Function prototypes
 
 #endif // EX_0186_FINDMAXPTR_H
+int *ex_0186_FindMaxPtr(int *values, int size);
