@@ -10,3 +10,4 @@
 // Function prototypes
 
 #endif // EX_0188_REVERSEARRAYPTR_H
+void ex_0188_ReverseArrayPtr(const int *source, int *destination, int size);
