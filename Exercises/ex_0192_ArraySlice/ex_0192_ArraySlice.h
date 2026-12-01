@@ -10,3 +10,4 @@
 // Function prototypes
 
 #endif // EX_0192_ARRAYSLICE_H
+int ex_0192_ArraySlice(const int *source, int size, int start, int end, int *destination);
