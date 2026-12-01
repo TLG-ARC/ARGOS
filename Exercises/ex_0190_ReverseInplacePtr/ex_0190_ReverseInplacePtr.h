@@ -10,3 +10,4 @@
 // Function prototypes
 
 #endif // EX_0190_REVERSEINPLACEPTR_H
+void ex_0190_ReverseInplacePtr(int *array, int size);
