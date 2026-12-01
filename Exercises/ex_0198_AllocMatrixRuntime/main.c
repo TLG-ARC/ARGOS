@@ -9,6 +9,6 @@
 
 int main(void)
 {
-
+  ex_0198_AllocMatrixRuntime(2, 3);
   return 0;
 }
