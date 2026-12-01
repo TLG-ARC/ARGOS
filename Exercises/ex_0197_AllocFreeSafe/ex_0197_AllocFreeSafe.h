@@ -10,3 +10,4 @@
 // Function prototypes
 
 #endif // EX_0197_ALLOCFREESAFE_H
+int ex_0197_AllocFreeSafe(int **array, int size);
