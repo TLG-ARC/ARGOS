@@ -19,19 +19,9 @@ int ex_0197_AllocFreeSafe(int **array, int size)
             (*array)[i] = 0;
             count++;
         }
-
         return count;
     }
-
-    else if (size < -1)
-    {
-
-        free(*array);
-        *array = NULL;
-        return count;
-    }
-
-    if (size == 0)
+    else
     {
         free(*array);
         *array = NULL;
