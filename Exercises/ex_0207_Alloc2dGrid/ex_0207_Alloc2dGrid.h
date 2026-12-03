@@ -10,3 +10,4 @@
 // Function prototypes
 
 #endif // EX_0207_ALLOC2DGRID_H
+char **ex_0207_Alloc2dGrid(int rows, int cols, char fill);
