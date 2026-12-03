@@ -27,8 +27,4 @@ int ex_0197_AllocFreeSafe(int **array, int size)
         *array = NULL;
         return count;
     }
-
-    free(*array);
-    *array = NULL;
-    return -1;
 }
