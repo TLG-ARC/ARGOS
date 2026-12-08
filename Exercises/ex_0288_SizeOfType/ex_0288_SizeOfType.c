@@ -2,6 +2,7 @@
 
 // Standard includes
 #include <string.h>
+#include <stdio.h>
 
 // Local includes
 #include "ex_0288_SizeOfType.h"
@@ -11,41 +12,35 @@
 size_t ex_0288_SizeOfType(const char *typeName, size_t count)
 {
     size_t res = 0;
-    int size = 0;
 
-    if (*typeName == "char")
+    if (strcmp(typeName, "char") == 0)
     {
-        size = sizeof("char");
+        res = sizeof(char[count]);
     }
 
-    if (*typeName == "int")
+    if (strcmp(typeName, "int") == 0)
     {
-        size = sizeof("int");
+        res = sizeof(int[count]);
     }
 
-    if (*typeName == "double")
+    if (strcmp(typeName, "double") == 0)
     {
-        size = sizeof("double");
+        res = sizeof(double[count]);
     }
 
-    if (*typeName == "char *")
+    if (strcmp(typeName, "char *") == 0)
     {
-        size = sizeof("char *");
+        res = sizeof(char *[count]);
     }
 
-    if (*typeName == "int *")
+    if (strcmp(typeName, "int *") == 0)
     {
-        size = sizeof("int *");
+        res = sizeof(int *[count]);
     }
 
-    if (*typeName == "double *")
+    if (strcmp(typeName, "double *") == 0)
     {
-        size = sizeof("double *");
-    }
-
-    if (size > 0)
-    {
-        // res =
+        res = sizeof(double *[count]);
     }
 
     return res;
