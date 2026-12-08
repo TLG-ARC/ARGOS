@@ -10,3 +10,4 @@
 // Function prototypes
 
 #endif // EX_0291_WEEKDAYLETTER_H
+char ex_0291_WeekDayLetter(int day, int letter);
