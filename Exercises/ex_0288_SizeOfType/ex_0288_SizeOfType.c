@@ -2,7 +2,6 @@
 
 // Standard includes
 #include <string.h>
-#include <stdio.h>
 
 // Local includes
 #include "ex_0288_SizeOfType.h"
