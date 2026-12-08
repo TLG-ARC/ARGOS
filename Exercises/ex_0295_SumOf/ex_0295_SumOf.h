@@ -8,5 +8,5 @@
 // Local includes
 
 // Function prototypes
-
+int ex_0295_SumOf(int n, ...);
 #endif // EX_0295_SUMOF_H
